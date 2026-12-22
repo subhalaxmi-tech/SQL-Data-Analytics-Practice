@@ -8,7 +8,7 @@ This repository documents my hands-on SQL learning journey, where I practise SQL
 - MySQL
 - MySQL Workbench
 
-## Topics Covered
+## Learning Roadmap
 
 | Topic | Concepts |
 |---|---|
