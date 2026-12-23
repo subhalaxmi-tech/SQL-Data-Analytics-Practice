@@ -1,3 +1,11 @@
+-- ==========================================
+-- SQL DATA ANALYTICS PRACTICE
+-- Day 02: Aggregate Functions
+-- Total Questions: 25
+-- Database: Data_Analytics_Practice
+-- Tool: MySQL Workbench
+-- ==========================================
+
 #--- 1. Count the total number of employees.
 select count(*) from Employees;
 
