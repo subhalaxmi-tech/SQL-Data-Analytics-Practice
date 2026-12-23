@@ -33,6 +33,8 @@ SQL-Data-Analytics-Practice/
 │   └── day01_sql_fundamentals.sql
 │
 ├── 02_Aggregate_Functions/
+│   └── day02_aggregate_functions.sql
+│
 ├── 03_SQL_Joins/
 ├── 04_Subqueries/
 ├── 05_Advanced_SQL/
