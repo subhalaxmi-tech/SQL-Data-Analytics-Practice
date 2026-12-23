@@ -20,9 +20,29 @@ This repository documents my hands-on SQL learning journey, where I practise SQL
 
 ## Practice Progress
 
-| Day | Topic | Questions Solved | Status |
-|---|---|---:|---|
-| Day 01 | SQL Fundamentals | 15 | Completed |
+Day
+
+Topic
+
+Questions Solved
+
+Status
+
+Day 01
+
+SQL Fundamentals
+
+15
+
+Completed
+
+Day 02
+
+Aggregate Functions, GROUP BY, HAVING
+
+25
+
+Completed
 
 ## Repository Structure
 
